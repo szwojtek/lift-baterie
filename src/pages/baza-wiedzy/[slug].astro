@@ -65,7 +65,7 @@ const dateFormatted = post.data.pubDate.toLocaleDateString('pl-PL', {
     {/* Label and name only: a full sentence here would repeat on every article and trip the
         "same copy on 3+ pages" check in scripts/check-content.mjs. */}
     <p class="mt-10 rounded-2xl bg-brand-50 p-6 font-semibold text-ink-800">
-      Usługa: <a href={href(service.to)} class="text-brand-700 hover:underline">{service.title} →</a>
+      Usługa: <a href={href(service.to)} class="text-brand-700 hover:underline">{service.title}&nbsp;→</a>
     </p>
 
     <aside class="mt-12 border-t border-gray-200 pt-8">
