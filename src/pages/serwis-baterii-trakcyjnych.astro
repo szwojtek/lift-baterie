@@ -18,10 +18,15 @@ const faq = [
   { q: "Czy obsługujecie firmy w całej Polsce?", a: "Tak, serwis jest mobilny i ogólnopolski. Koszt dojazdu uwzględniamy w wycenie po pomiarach." },
 ];
 
+// The only list of cities on the site, already in the genitive the sentence needs ("do Poznania").
+// Add a city only after the client confirms he travels there; Intl joins two names or more.
+const serviceCities = ['Poznania', 'Wrocławia'];
+const serviceCitiesText = new Intl.ListFormat('pl', { type: 'conjunction' }).format(serviceCities);
+
 ---
 
 <BaseLayout
-  title="Mobilny serwis baterii trakcyjnych | LIFT Baterie"
+  title="Serwis baterii trakcyjnych u klienta, cała Polska | LIFT Baterie"
   description="Mobilny serwis baterii trakcyjnych: przeglądy co 1/3/6 miesięcy, naprawa, wymiana ogniw bez transportu baterii, w oknach serwisowych. Tel. 695 946 842"
   extraSchema={[faqSchema(faq), 
     serviceSchema({
@@ -85,6 +90,11 @@ const faq = [
     </p>
 
     <Photo photo={PHOTOS.batteryInTruck} class="mt-8" sizes="(min-width: 768px) 48rem, 100vw" widths={[480, 768, 1200]} />
+
+    <h2 class="mt-10 border-l-4 border-brand-500 pl-4 font-display text-2xl font-bold">Gdzie dojeżdżamy</h2>
+    <p class="mt-4 text-gray-700">
+      Dojeżdżamy z Kielc do magazynów i zakładów w całej Polsce, także do {serviceCitiesText}.
+    </p>
 
     <div class="mt-8 rounded-2xl bg-brand-50 p-6 text-center">
       <p class="font-semibold text-ink-800">Umów przegląd parku baterii albo zapytaj o kontrakt serwisowy</p>

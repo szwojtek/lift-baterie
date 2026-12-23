@@ -9,8 +9,12 @@ const blog = defineCollection({
     seoTitle: z.string().optional(),
     description: z.string(),
     pubDate: z.coerce.date(),
-    /** Money page the article funnels to, as a site-absolute path. */
-    ctaPath: z.string().default('/bezplatna-konsultacja'),
+    /**
+     * Service page the article leads to: a `to` from config/services.ts. No default, and the match
+     * is checked in [slug].astro rather than here: Astro caches validated entries and would not
+     * re-check them after a change in services.ts alone.
+     */
+    ctaPath: z.string(),
   }),
 });
 

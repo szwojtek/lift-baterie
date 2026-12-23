@@ -90,7 +90,7 @@ const ogImage = new URL(href('/og-image.png'), Astro.site);
     {
       analyticsOn && (
         <>
-          {/* Order matters: 1. Consent Mode v2 defaults -> 2. CookieYes -> 3. GTM -> 4. GSC */}
+          {/* Order matters: 1. Consent Mode v2 defaults -> 2. CookieYes -> 3. GTM */}
           <script is:inline>
             window.dataLayer = window.dataLayer || [];
             function gtag() { dataLayer.push(arguments); }
@@ -126,7 +126,6 @@ const ogImage = new URL(href('/og-image.png'), Astro.site);
               f.parentNode.insertBefore(j, f);
             })(window, document, 'script', 'dataLayer', gtmId);
           </script>
-          <meta name="google-site-verification" content={SITE.gscVerification} />
         </>
       )
     }

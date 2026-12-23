@@ -5,6 +5,7 @@ import Photo from '../components/Photo.astro';
 import ResultsTable from '../components/ResultsTable.astro';
 import { PHOTOS } from '../config/photos';
 import { testimonialOsmWloszczowa, testimonialUnimax, testimonialFirmaLogistyczna } from '../data/testimonials';
+import { href } from '../utils/url';
 
 const gallery = [
   PHOTOS.batteryUnderRegeneration,
@@ -51,7 +52,10 @@ const cases = [
   <section class="mx-auto max-w-6xl px-4 pt-16 pb-10">
     <h1 class="font-display text-3xl font-bold sm:text-4xl">Realizacje</h1>
     <p class="mt-4 max-w-2xl text-gray-600">
-      Każdą usługę kończymy raportem przed/po. Poniżej wybrane wdrożenia u klientów z całej Polski.
+      Każdą usługę, od
+      <a href={href('/regeneracja-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">regeneracji baterii trakcyjnych</a>
+      po <a href={href('/serwis-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">serwis baterii u klienta</a>,
+      kończymy raportem przed/po. Poniżej wybrane wdrożenia u klientów z całej Polski.
     </p>
   </section>
 

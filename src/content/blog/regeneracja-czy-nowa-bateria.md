@@ -7,7 +7,8 @@ ctaPath: "/regeneracja-baterii-trakcyjnych"
 ---
 
 Gdy bateria przestaje trzymać zmianę, dostawca wózków ma zwykle jedną odpowiedź: nowa bateria.
-Tymczasem w większości przypadków istnieje druga droga: **regeneracja, która kosztuje do 70% mniej**
+Tymczasem w większości przypadków istnieje druga droga:
+[regeneracja akumulatorów trakcyjnych](../regeneracja-baterii-trakcyjnych), która kosztuje **do 70% mniej**
 i przywraca baterii użytkową sprawność. Poniżej uczciwe porównanie obu opcji.
 
 ## Co naprawdę porównujesz
@@ -44,6 +45,9 @@ Uczciwie: regeneracja nie jest cudownym środkiem na wszystko. Nowa bateria wygr
 
 Dlatego proces powinien zawsze zaczynać się od pomiarów. Serwis, który obiecuje regenerację każdej
 baterii bez diagnostyki, oszczędza na etapie, który chroni Twoje pieniądze.
+
+Jeśli razem z baterią kończy się sam wózek, zestaw cenę nowej baterii z ceną nowego wózka. Modele i raty
+sprawdzisz w naszym [katalogu wózków widłowych WÓZKARNIA](https://wozkarnia.pl/).
 
 ## Rachunek, który warto zrobić
 

@@ -49,7 +49,7 @@ zlecenia.
 Dostajesz dokument z parametrami sprzed i po regeneracji (napięcia, gęstości, pojemność) oraz krótkie
 zalecenia eksploatacyjne dla operatorów, które utrwalają efekt (prawidłowe ładowanie, kontrola poziomu
 elektrolitu, higiena pracy z baterią). Raport jest też naturalnym punktem odniesienia przy kolejnych
-przeglądach w ramach [serwisu baterii](../serwis-baterii-trakcyjnych).
+przeglądach w ramach [serwisu baterii trakcyjnych](../serwis-baterii-trakcyjnych).
 
 ## Ile to trwa i czy magazyn musi stanąć?
 

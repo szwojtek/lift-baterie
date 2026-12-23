@@ -45,6 +45,7 @@ const faq = [
   { q: "Do jakiej sprawności wraca bateria po regeneracji?", a: `To zależy od stanu przy przyjęciu, dlatego zaczynamy od pomiaru. W naszych raportach ${resultsSentence()}. Wynik zawsze potwierdza test rozładowania i raport przed/po. Jeśli bateria nie przekroczy granicy zużycia, czyli ${END_OF_LIFE_PCT}% pojemności znamionowej, nie uznajemy usługi za wykonaną.` },
   { q: "Ile trwa regeneracja baterii trakcyjnej?", a: "Zależnie od stanu baterii i liczby sztuk: od jednej doby do kilku dni. Przy większych parkach pracujemy rotacyjnie, żeby flota wózków cały czas miała zasilanie." },
   { q: "Czy regeneracja działa na baterie żelowe i AGM?", a: "Tak. Parametry procesu dobieramy do technologii baterii (Pb / GEL / AGM), a kwalifikację zawsze poprzedzają pomiary." },
+  { q: "Czy bateria trakcyjna i akumulator trakcyjny to to samo?", a: "W praktyce tak. Obie nazwy oznaczają zestaw ogniw, który zasila wózek widłowy, więc regeneracja akumulatorów trakcyjnych to ta sama usługa co regeneracja baterii trakcyjnych." },
   { q: "Czy dostanę gwarancję na efekt?", a: "Efekt potwierdza test pojemności. Warunki gwarancji na wykonaną usługę określamy w ofercie po pomiarach na miejscu, zależnie od stanu i wieku baterii." },
   { q: "Co jeśli bateria nie nadaje się do regeneracji?", a: "Dowiesz się tego po pierwszych pomiarach na miejscu, razem z rekomendacją wymiany, zanim zaczniemy regenerację. Nie bierzemy zleceń, które nie rokują." },
 ];
@@ -100,7 +101,7 @@ const faq = [
 
   <section class="bg-gray-50">
     <div class="mx-auto max-w-3xl px-4 py-14">
-      <h2 class="border-l-4 border-brand-500 pl-4 font-display text-2xl font-bold">Procedura LIFT: pełny przebieg regeneracji</h2>
+      <h2 class="border-l-4 border-brand-500 pl-4 font-display text-2xl font-bold">Jak przebiega regeneracja akumulatorów trakcyjnych: procedura LIFT</h2>
       <p class="mt-2 text-gray-600">
         Każdy etap kończy się pomiarem. Proces odbywa się na miejscu, bateria nie wyjeżdża z zakładu.
       </p>
@@ -131,10 +132,10 @@ const faq = [
   <section class="mx-auto max-w-3xl px-4 py-14">
     <h2 class="border-l-4 border-brand-500 pl-4 font-display text-2xl font-bold">Regenerujemy baterie Pb, żelowe (GEL) i AGM</h2>
     <p class="mt-4 text-gray-700">
-      Obsługujemy wszystkie popularne typy baterii trakcyjnych: klasyczne kwasowo-ołowiowe (PzS/PzB),
-      żelowe oraz AGM, niezależnie od marki wózka i producenta baterii. Parametry procesu dobieramy do
-      technologii ogniw. Pracujemy dla magazynów, zakładów produkcyjnych, centrów dystrybucyjnych
-      i chłodni.
+      Regenerujemy baterie kwasowe, żelowe i AGM, litowych nie. Akumulatory trakcyjne tych trzech typów, w tym
+      klasyczne kwasowo-ołowiowe PzS i PzB, obsługujemy niezależnie od marki wózka i producenta baterii.
+      Parametry procesu dobieramy do technologii ogniw. Pracujemy dla magazynów, zakładów produkcyjnych,
+      centrów dystrybucyjnych i chłodni.
     </p>
 
     <Photo photo={PHOTOS.batteryNameplate} class="mt-8" sizes="(min-width: 768px) 48rem, 100vw" widths={[480, 768, 1200]} />

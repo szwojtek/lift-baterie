@@ -4,6 +4,7 @@ import CtaBand from '../components/CtaBand.astro';
 import Photo from '../components/Photo.astro';
 import { PHOTOS } from '../config/photos';
 import { SITE } from '../config/site';
+import { href } from '../utils/url';
 
 const timeline = [
   {
@@ -44,7 +45,9 @@ const timeline = [
       {SITE.name} to marka firmy {SITE.legalName} z Kielc, działającej w branży wózków widłowych
       od {SITE.foundingYear} roku. Przez lata serwisowania wózków zobaczyliśmy z bliska, ile firmy
       przepłacają za przedwczesną wymianę baterii. Wokół tego zbudowaliśmy specjalizację: mobilną
-      regenerację, profilaktykę i serwis baterii przemysłowych w całej Polsce.
+      <a href={href('/regeneracja-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">regenerację baterii trakcyjnych</a>,
+      profilaktykę i <a href={href('/serwis-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">serwis baterii przemysłowych</a>
+      w całej Polsce.
     </p>
     <p class="mt-4 text-gray-700">
       Pracujemy tak, jak sami chcielibyśmy być obsługiwani: zaczynamy od bezpłatnej konsultacji i pomiarów na miejscu,

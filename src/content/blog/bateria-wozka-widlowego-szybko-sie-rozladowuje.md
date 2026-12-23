@@ -51,13 +51,15 @@ w chłodniach wymaga odpowiednio dobranych baterii i zmienionego harmonogramu ł
 
 Najczęstsza techniczna przyczyna utraty pojemności. Twarda warstwa siarczanu ołowiu odkłada się na
 płytach i blokuje reakcję chemiczną. Dobra wiadomość: zasiarczenie jest w większości przypadków
-**odwracalne**: usuwa je [profesjonalne odsiarczanie i regeneracja](../regeneracja-baterii-trakcyjnych).
+**odwracalne**: usuwa je odsiarczanie i
+[regeneracja baterii do wózków widłowych](../regeneracja-baterii-trakcyjnych).
 
 ### 8. Rozjechane parametry ogniw
 
 W pakiecie 24 lub 40 ogniw zawsze któreś starzeje się szybciej. Najsłabsze ogniwo wyznacza pojemność
 całej baterii. Rozwiązaniem jest [ładowanie wyrównawcze i formatowanie](../formatowanie-baterii-trakcyjnych),
-a w skrajnych przypadkach wymiana pojedynczego ogniwa.
+a w skrajnych przypadkach wymiana pojedynczego ogniwa w ramach
+[serwisu baterii trakcyjnych](../serwis-baterii-trakcyjnych).
 
 ### 9. Zły lub źle skonfigurowany prostownik
 

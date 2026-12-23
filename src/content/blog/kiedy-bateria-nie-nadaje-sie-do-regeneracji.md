@@ -3,7 +3,7 @@ title: "Kiedy bateria trakcyjna NIE nadaje się do regeneracji"
 seoTitle: "Kiedy bateria nie nadaje się do regeneracji"
 description: "Regeneracja nie jest cudownym środkiem. Oto uszkodzenia, których nie cofnie żadna technologia, oraz jak je rozpoznać, zanim zapłacisz za usługę bez efektu."
 pubDate: 2026-07-07
-ctaPath: "/bezplatna-konsultacja"
+ctaPath: "/serwis-baterii-trakcyjnych"
 ---
 
 Tak, żyjemy z regeneracji baterii. Mimo to część zleceń odrzucamy już po pierwszych pomiarach,
@@ -46,7 +46,7 @@ Skorodowana krata rozpada się przy próbie głębszego cyklowania.
   Dobry serwis powie: „spróbujemy, ale sukces potwierdzi dopiero test" i nie weźmie pieniędzy
   za baterię, która testu nie zda.
 - **Pojedyncze słabe ogniwa w zdrowym pakiecie:** to nie dyskwalifikacja, lecz wskazanie do
-  [wymiany ogniw i serwisu](../serwis-baterii-trakcyjnych) zamiast pełnej regeneracji.
+  [wymiany ogniw w ramach serwisu](../serwis-baterii-trakcyjnych) zamiast pełnej regeneracji.
 
 ## Jak rozpoznać, z którym przypadkiem masz do czynienia?
 
