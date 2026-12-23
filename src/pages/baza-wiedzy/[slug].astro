@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CtaBand from '../../components/CtaBand.astro';
+import { SERVICES } from '../../config/services';
 import { articleSchema, breadcrumbSchema } from '../../utils/schema';
 import { href } from '../../utils/url';
 
@@ -13,6 +14,13 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const path = `/baza-wiedzy/${post.id}`;
+
+// Stops the build instead of dropping the box: `ctaPath` sat unused in the articles for months
+// (LFB-013) because nothing complained that it led nowhere.
+const service = SERVICES.find((s) => s.to === post.data.ctaPath);
+if (!service) {
+  throw new Error(`${post.id}: ctaPath "${post.data.ctaPath}" is not a service from src/config/services.ts`);
+}
 
 const related = (await getCollection('blog'))
   .filter((p) => p.id !== post.id)
@@ -53,6 +61,12 @@ const dateFormatted = post.data.pubDate.toLocaleDateString('pl-PL', {
     <div class="prose prose-gray mt-8 max-w-none prose-headings:font-display prose-a:text-brand-600">
       <Content />
     </div>
+
+    {/* Label and name only: a full sentence here would repeat on every article and trip the
+        "same copy on 3+ pages" check in scripts/check-content.mjs. */}
+    <p class="mt-10 rounded-2xl bg-brand-50 p-6 font-semibold text-ink-800">
+      Usługa: <a href={href(service.to)} class="text-brand-700 hover:underline">{service.title}</a>
+    </p>
 
     <aside class="mt-12 border-t border-gray-200 pt-8">
       <h2 class="font-display text-xl font-bold">Czytaj także</h2>

@@ -6,6 +6,7 @@ import ContactForm from '../components/ContactForm.astro';
 import FaqList from '../components/FaqList.astro';
 import Hero from '../components/Hero.astro';
 import { SITE } from '../config/site';
+import { href } from '../utils/url';
 import { breadcrumbSchema, serviceSchema, faqSchema } from '../utils/schema';
 
 const faq = [
@@ -146,7 +147,9 @@ const faq = [
     </p>
     <p class="mt-4 text-gray-700">
       Obsługujemy akumulatory kwasowo-ołowiowe, EFB i AGM. Masz w magazynach również wózki widłowe?
-      Jedna wizyta może objąć oba parki: baterie trakcyjne i akumulatory rozruchowe.
+      Jedna wizyta może objąć oba parki: baterie trakcyjne i akumulatory rozruchowe. Dla wózków prowadzimy
+      <a href={href('/regeneracja-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">regenerację baterii trakcyjnych</a>
+      i <a href={href('/serwis-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">serwis baterii trakcyjnych u klienta</a>.
     </p>
   </section>
 

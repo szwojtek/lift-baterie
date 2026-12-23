@@ -10,6 +10,7 @@ import Photo from '../components/Photo.astro';
 import ProofStrip from '../components/ProofStrip.astro';
 import PhoneIcon from '../components/icons/PhoneIcon.astro';
 import { PHOTOS } from '../config/photos';
+import { SERVICES } from '../config/services';
 import { SITE } from '../config/site';
 import { href } from '../utils/url';
 import { testimonialUnimax } from '../data/testimonials';
@@ -17,29 +18,6 @@ import { testimonialUnimax } from '../data/testimonials';
 const latestPosts = (await getCollection('blog'))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 3);
-
-const services = [
-  {
-    title: 'Regeneracja baterii trakcyjnych',
-    desc: 'Przywracamy pojemność baterii Pb, GEL i AGM bez wymiany na nowe. Diagnostyka, desulfatacja i test końcowy.',
-    to: '/regeneracja-baterii-trakcyjnych',
-  },
-  {
-    title: 'Serwis i przeglądy baterii',
-    desc: 'Przeglądy co 1, 3 lub 6 miesięcy, naprawy i wymiana ogniw. Serwis przyjeżdża do baterii, nie odwrotnie.',
-    to: '/serwis-baterii-trakcyjnych',
-  },
-  {
-    title: 'Formatowanie i profilaktyka',
-    desc: 'Coroczne formatowanie i ładowanie wyrównawcze zatrzymują zasiarczenie, zanim odbierze pojemność.',
-    to: '/formatowanie-baterii-trakcyjnych',
-  },
-  {
-    title: 'Szkolenia z eksploatacji',
-    desc: 'Praktyczne szkolenia dla operatorów i utrzymania ruchu, na Waszych bateriach i prostownikach.',
-    to: '/szkolenia-obsluga-baterii-trakcyjnych',
-  },
-];
 
 const steps = [
   {
@@ -171,7 +149,7 @@ const faq = [
           Cały proces odbywa się na miejscu, bez wysyłania baterii do serwisu. Dojeżdżamy do magazynów
           i baz w całej Polsce, a terminy planujemy tak, żeby hala pracowała normalnie: nocą, w weekend
           albo między zmianami. Park baterii utrzymujemy w formie przez
-          <a href={href('/serwis-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">przeglądy okresowe</a>
+          <a href={href('/serwis-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">serwis baterii trakcyjnych</a>
           i coroczne <a href={href('/formatowanie-baterii-trakcyjnych')} class="font-semibold text-brand-600 hover:underline">formatowanie baterii</a>.
         </p>
       </div>
@@ -188,7 +166,7 @@ const faq = [
   <section class="mx-auto max-w-6xl px-4 py-16">
     <h2 class="border-l-4 border-brand-500 pl-4 font-display text-2xl font-bold sm:text-3xl">Nasze usługi</h2>
     <div class="mt-8 grid gap-6 sm:grid-cols-2">
-      {services.map((s) => (
+      {SERVICES.map((s) => (
         <a href={href(s.to)} class="group rounded-2xl border border-gray-200 p-6 transition hover:-translate-y-0.5 hover:border-brand-500 hover:shadow-lg">
           <h3 class="font-display text-lg font-bold">{s.title}</h3>
           <p class="mt-2 text-sm text-gray-600">{s.desc}</p>

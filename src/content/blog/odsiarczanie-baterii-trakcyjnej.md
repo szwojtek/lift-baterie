@@ -8,7 +8,8 @@ ctaPath: "/regeneracja-baterii-trakcyjnych"
 
 Jeśli bateria Twojego wózka „nie trzyma", to bardzo prawdopodobne, że winne jest zasiarczenie.
 To najczęstsza, a zarazem **najbardziej odwracalna** przyczyna utraty pojemności baterii
-kwasowo-ołowiowych. Wyjaśniamy mechanizm bez marketingowej mgły.
+kwasowo-ołowiowych. Wyjaśniamy, skąd się bierze i jak odwraca je
+[regeneracja baterii trakcyjnych](../regeneracja-baterii-trakcyjnych), bez marketingowej mgły.
 
 ## Skąd bierze się zasiarczenie
 
