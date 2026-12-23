@@ -203,6 +203,10 @@ const ogImage = new URL(href('/og-image.png'), Astro.site);
           io.observe(el);
         }
 
+        // Watched one by one: a heading outside the `section > div.mx-auto` layout is in no
+        // reveal target, and its accent bar would stay hidden for good.
+        document.querySelectorAll('h2[class*="border-l-4"]').forEach((heading) => io.observe(heading));
+
         // Timelines (procedure on home, history on the about page) draw their line
         // top-down once they scroll into view; step markers ignite via CSS.
         const lineIo = new IntersectionObserver(

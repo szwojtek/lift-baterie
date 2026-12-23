@@ -174,7 +174,7 @@ body {
     transform-origin: bottom;
     transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s;
   }
-  .js :is([data-reveal].revealed h2[class*="border-l-4"], h2[class*="border-l-4"].revealed)::before {
+  .js h2[class*="border-l-4"].revealed::before {
     transform: scaleY(1);
   }
 
